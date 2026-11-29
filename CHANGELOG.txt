@@ -1,3 +1,23 @@
+Version 0.2.0
+	Changing default EEPROM addressing for devices, main HUB, extender HUBs.
+	Adding 2 inputs module implementation.
+	Adding 4 inputs module implementation.
+	Adding 8 inputs module implementation.
+	Adding 1 simple LED module implementation.
+	Adding 2 simple LEDs module implementation.
+	Adding 1 RGB module implementation.
+	Adding extender HUB implementation.
+	Adding OutputInterfaces implementation (Led, DirectPWM, Relay, ServoMotor).
+	Adding 8 outpunts module for servo motors implementation.
+	Adding power converter module control.
+	Adapting STTS22H temperature sensor to new HAL implementation in EBF.
+	Adapting to the new error reporting implementation in EBF.
+	Adding TMP102 temperature sensor implementation.
+	Fix polling interval processing in the PnP modules code.
+	Led interface enhanced with number of blinks parameter.
+	Adding 2 outputs JST-SH adapter module implementation.
+	Adding 2 outputs 5A module implementation.
+
 Version 0.1.4
 	Aligning to new timers initilization from EBF 0.3.2
 
