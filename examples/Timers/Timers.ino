@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include "PlugAndPlay.h"
 
-// This is an example for basic Plug-n-Play code strucure
+// This is an example for basic Plug-n-Play code structure
 // The code will initialize 2 timers with different intervals.
 // One timer will print a counter value to the serial interface
 // Another timer will utilize LED's internal Blink() functionality
@@ -25,7 +25,7 @@ PnP_StatusLed led;
 
 bool fastBlink = false;
 
-// This function will be called every time the LED_TIMER expires
+// This function will be called every time the ledTimer expires
 void onLedTimer()
 {
 	// If we're in fast blinking mode
@@ -46,7 +46,7 @@ void onLedTimer()
 
 int counter = 0;
 
-// This function will be called every time the PRINT_TIMER expires
+// This function will be called every time the printTimer expires
 void onPrintTimer()
 {
 	// Printing is done the same way as you would do with the Arduino's Serial object
@@ -68,7 +68,7 @@ void setup()
 	// EBF error reporting interface should be set before the initialization
 	EBF.SetErrorHandlerSerial(serial);
 
-	// EBF is the first thing that should be initialized, with the maximum timers to be used
+	// EBF is the first thing that should be initialized.
 	// The parameter specifies how many interrupt events can be queued in transition
 	// between the interrupt execution (ISR) and the normal run loop.
 	// For light applications without fast events and long execution, number 4 might be enough.
@@ -81,14 +81,14 @@ void setup()
 	// Initialize the status LED
 	led.Init();
 
-	// Initialize the LED_TIMER to 1000mSec (1 second)
-	// The onLedTimer function will be called every time the LED_TIMER expires
+	// Initialize the ledTimer to 1000mSec (1 second)
+	// The onLedTimer function will be called every time the ledTimer expires
 	ledTimer.Init(onLedTimer, 1000);
 	// Start the timer
 	ledTimer.Start();
 
-	// Initialize the PRINT_TIMER to 3000mSec (3 seconds)
-	// The onPrintTimer function will be called every time the PRINT_TIMER expires
+	// Initialize the printTimer to 3000mSec (3 seconds)
+	// The onPrintTimer function will be called every time the printTimer expires
 	printTimer.Init(onPrintTimer, 3000);
 	// Start the timer
 	printTimer.Start();

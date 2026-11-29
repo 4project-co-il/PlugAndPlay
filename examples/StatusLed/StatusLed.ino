@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include "PlugAndPlay.h"
 
-// This is an example for basic Plug-n-Play code strucure
+// This is an example for basic Plug-n-Play code strtucure
 // This example will blink the status led on the PnP development board in 1Hz intervals
 
 // Objects creation
@@ -44,7 +44,7 @@ void setup()
 	// EBF error reporting interface should be set before the initialization
 	EBF.SetErrorHandlerSerial(serial);
 
-	// EBF is the first thing that should be initialized, with the maximum timers to be used
+	// EBF is the first thing that should be initialized.
 	// The parameter specifies how many interrupt events can be queued in transition
 	// between the interrupt execution (ISR) and the normal run loop.
 	// For light applications without fast events and long execution, number 4 might be enough.
