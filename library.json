@@ -7,6 +7,12 @@
         "type": "git",
         "url": "https://github.com/4project-co-il/PlugAndPlay"
     },
+    "authors":
+    {
+        "name": "Alex",
+        "email": "info@4project.co.il",
+        "url": "https://www.4project.co.il/"
+    },
     "frameworks": ["arduino"],
     "platforms": "*",
     "build": {
