@@ -17,7 +17,7 @@ PnP_Serial serial;
 
 int counter = 0;
 
-// This function will be called every time the PRINT_TIMER expires
+// This function will be called every time the timer expires
 void onTimer()
 {
 	// Printing is done the same way as you would do with the Arduino's Serial object
@@ -49,8 +49,8 @@ void setup()
 	// Initialize serial interface object
 	serial.Init();
 
-	// Initialize the PRINT_TIMER to 1000mSec (1 second)
-	// The onTimer function will be called every time the PRINT_TIMER expires
+	// Initialize the timer to 1000mSec (1 second)
+	// The onTimer function will be called every time the timer expires
 	timer.Init(onTimer, 1000);
 	// Start the timer
 	timer.Start();
