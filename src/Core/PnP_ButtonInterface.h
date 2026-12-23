@@ -18,6 +18,8 @@ class PnP_ButtonInterface : public PnP_InputInterface {
 
 		virtual InputInterface_Type GetType() { return InputInterface_Type::BUTTON; }
 
+		static PnP_ButtonInterface* GetCurrentInterface() { return (PnP_ButtonInterface*)PnP_InputInterface::GetCurrentInterface(); }
+
 		// Time in milli-Sec that will trigger onLongPress callback if the button is kept pressed
 		void SetLongPressTime(uint16_t msTime) { this->longPressTime = msTime; }
 

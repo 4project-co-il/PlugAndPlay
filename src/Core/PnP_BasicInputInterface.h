@@ -18,6 +18,8 @@ class PnP_BasicInputInterface : public PnP_InputInterface {
 
 		virtual InputInterface_Type GetType() { return InputInterface_Type::INPUT; }
 
+		static PnP_BasicInputInterface* GetCurrentInterface() { return (PnP_BasicInputInterface*)PnP_InputInterface::GetCurrentInterface(); }
+
 		uint8_t SetOnChange(EBF_CallbackType callbackFunc) { this->onChangeCallback = callbackFunc; return EBF_OK; }
 
 	protected:
